@@ -18,7 +18,7 @@ window.DN_NOTES = [
     chapter: "Unit 1: Introduction to IT-ITeS Industry",
     desc: "IT aur ITeS ka difference, examples ke saath — pehli Short ke handwritten notes.",
     video: "https://youtube.com/shorts/79vuQaGvLH8",
-    pdf: "",
+    pdf: "notes/Class-9-IT-402-Unit-1-IT-vs-ITeS-Notes.pdf",
     tags: ["IT", "ITeS", "Unit 1", "402"]
   },
   {
