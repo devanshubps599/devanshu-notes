@@ -246,3 +246,143 @@ window.DN_DEFAULT_CONTENT = {
   points: ["Chapter ka syllabus aur marks weightage pehle dekho", "Important terms ki definition apne words me likho", "Har topic ke 5 practice questions solve karo", "Doubt ho to video ke comment me poochho"],
   practice: "Is chapter ke 5 important questions apni copy me likhkar jawab dene ki koshish karo."
 };
+
+// ---- V3: Har page ka bhara hua content ----
+Object.assign(window.DN_CONTENT, {
+  "class9-digital-documentation-1": {
+    summary: "Digital Documentation matlab computer par document banana, edit karna aur save karna. LibreOffice Writer ek free word processor hai jisme letter, notice, assignment aur project report bante hain.",
+    points: ["Word processor ke fayde: editing aasan, spelling check, formatting, print", "Naya document: Ctrl+N, Save: Ctrl+S, Open: Ctrl+O", "File formats: .odt (Writer), .docx (Word), .pdf (share/print)", "Cursor jahan blink karta hai, typing wahi se hoti hai", "Undo Ctrl+Z galti wapas leta hai, Redo Ctrl+Y phir se karta hai"],
+    practice: "Writer me apne school ke baare me 10 line ka document banao, heading bold karo aur PDF me export karo.",
+    sections: [{h:"Exam me kya aata hai", b:"Word processor ki definition, Writer window ke parts, file formats aur shortcuts par MCQ aur short questions aate hain."},{h:"Common galti", b:"Document save kiye bina band karna. Har 5 minute me Ctrl+S dabane ki aadat daalo."}]
+  },
+  "class9-digital-documentation-2": {
+    summary: "Editing matlab likhe hue text ko sudharna — select, cut, copy, paste, find & replace aur spelling check. Achha document pehle draft se nahi, achhi editing se banta hai.",
+    points: ["Cut Ctrl+X, Copy Ctrl+C, Paste Ctrl+V", "Find Ctrl+F, Find & Replace Ctrl+H", "Spelling check ke liye F7", "Double-click = word select, triple-click = paragraph select", "Clipboard me cut/copy kiya hua data rehta hai"],
+    practice: "Ek paragraph likho, usme apna naam 3 jagah badlo Find & Replace se, phir spelling check chalao.",
+    sections: [{h:"Practical tip", b:"Paste karte time formatting bigde to Paste Special (Ctrl+Shift+V) se unformatted text choose karo."}]
+  },
+  "class9-digital-documentation-3": {
+    summary: "Formatting document ko sundar aur padhne layak banati hai — font, size, bold/italic, alignment, line spacing, margins aur page setup. Content achha ho lekin formatting kharab ho to marks katte hain.",
+    points: ["Bold Ctrl+B, Italic Ctrl+I, Underline Ctrl+U", "Alignment: Left Ctrl+L, Center Ctrl+E, Right Ctrl+R, Justify Ctrl+J", "Heading ke liye bada font, body ke liye 12pt aam hai", "Line spacing aur paragraph spacing se page saaf dikhta hai", "Header/footer me page number aur title lagta hai"],
+    practice: "Ek notice ko proper format me banao — heading center, date right, body justified.",
+    sections: [{h:"Board tip", b:"Formatting ke shortcut keys ki table yaad kar lo, MCQ pakke hain."}]
+  },
+  "class9-digital-documentation-4": {
+    summary: "Tables data ko rows aur columns me saaf dikhati hain. Graphics yani images, shapes aur charts document ko samajhne me aasan banate hain.",
+    points: ["Table insert: Insert > Table, rows-columns choose karo", "Cells ko merge/split kiya ja sakta hai", "Image lagakar uska size aur wrap style badal sakte hain", "Table me sorting aur simple formula bhi lag sakta hai", "Caption image/table ke neeche uska naam hota hai"],
+    practice: "Apni class ki time-table Writer me banao aur ek image lagakar caption do.",
+    sections: [{h:"Practical me", b:"Time-table aur marksheet type table banana sabse common practical task hai."}]
+  },
+  "class9-digital-documentation-5": {
+    summary: "Print setup se page sahi size aur margin me print hota hai. Mail Merge ek hi letter ko bahut saare logo ke naam-pate ke saath bhejne ki technique hai.",
+    points: ["Print Preview Ctrl+Shift+O — print se pehle hamesha dekho", "Mail Merge ke 3 hisse: main document, data source, merged document", "Data source me naam-pata table me hota hai", "Page setup: paper size, orientation, margins", "PDF export share karne ke liye best hai"],
+    practice: "5 doston ke naam ki list banakar Mail Merge se invitation letter taiyaar karo.",
+    sections: [{h:"Exam point", b:"Mail Merge ke steps order me yaad karo — sequence wala question aata hai."}]
+  },
+  "class12-python-part-1": {
+    summary: "Python revision tour: variables, data types, operators, flow control, strings, lists, tuples aur dictionary. Board ke output-based questions yahi se bante hain, isliye har concept example ke saath pakka karo.",
+    points: ["List mutable hai, tuple immutable — ye difference pakka aata hai", "String slicing: s[start:stop:step], negative index peeche se", "Dictionary key-value pairs me data rakhti hai", "for loop sequence par, while loop condition par chalta hai", "Operator precedence: ** pehle, phir * /, phir + -"],
+    practice: "Ek list ke numbers ka sum, maximum aur reverse bina built-in function ke nikalo.",
+    sections: [{h:"Output question trick", b:"Code ko line-by-line copy par chalao, variable ki value har step par likho. Guess mat karo."}]
+  },
+  "class9-it402-pamphlet": {
+    summary: "Class 9 IT (402) session 2026-27 ka poora syllabus ek page me: Part A Employability Skills 10 marks, Part B Subject Skills 40 marks, Practical 50 marks. Kul 100 marks.",
+    points: ["Part B units: IT-ITeS, Data Entry, Digital Documentation, Spreadsheet, Presentation", "Theory 50 + Practical 50 = 100 marks", "Har unit ke notes aur Shorts is website par judte jayenge", "PA aur annual exam dono ki taiyaari isi roadmap se hogi"],
+    practice: "Pamphlet dekhkar apna weak unit chuno aur usi se revision shuru karo.",
+    sections: [{h:"Kaise use karein", b:"Jo unit complete ho jaye, uske aage tick lagao. Syllabus dikhta rahega to revision track par rahega."}]
+  },
+  "class9-data-entry": {
+    summary: "Data entry me sahi aur tez typing chahiye. Keyboard par home row (ASDF JKL;) se ungliyan chalti hain. Speed se pehle accuracy, phir speed apne aap badhti hai.",
+    points: ["Home row keys: A S D F aur J K L ;", "Typing speed WPM (words per minute) me naapi jati hai", "Numeric keypad numbers ke liye tez hota hai", "Sahi posture: peeth seedhi, screen aankh ke level par", "Roz 15 minute practice se speed dugni ho sakti hai"],
+    practice: "Roz 10 minute bina keyboard dekhe typing practice karo aur apni WPM note karo.",
+    sections: [{h:"Practical me", b:"Diye gaye paragraph ko time me type karna hota hai — accuracy par marks milte hain."}]
+  },
+  "class9-presentation": {
+    summary: "Digital Presentation (LibreOffice Impress) me slides banakar apni baat tasveeron aur points me samjhai jati hai. Achhi slide me kam shabd, bade akshar aur saaf design hota hai.",
+    points: ["Slide layout, theme aur master slide design decide karte hain", "Transition ek slide se dusri slide ka effect hai", "Animation ek hi slide ke andar object ka effect hai", "Ek slide par 5-6 line se zyada mat likho", "Slideshow chalane ke liye F5"],
+    practice: "Apne favourite subject par 5 slides ki presentation banao, ek chart aur ek image ke saath.",
+    sections: [{h:"Common galti", b:"Poora paragraph slide par chipkana. Slide points ke liye hai, bolna tumhe hai."}]
+  },
+  "class9-employability": {
+    summary: "Employability Skills woh skills hain jo naukri aur zindagi dono me kaam aati hain — communication, self-management, ICT, entrepreneurial aur green skills. Part A ke 10 marks yahi se aate hain.",
+    points: ["Communication: sunna, bolna, likhna — teeno saaf ho", "Self-management: time, stress aur goal sambhalna", "ICT skills: computer aur internet ka sahi use", "Entrepreneurial: business idea aur risk samajhna", "Green skills: environment ki raksha wale kaam"],
+    practice: "Har skill ka ek real-life example apni copy me likho.",
+    sections: [{h:"MCQ tip", b:"Part A ke sawal aasan hote hain — 10 ke 10 marks ka target rakho."}]
+  },
+  "class10-digital-documentation": {
+    summary: "Class 10 me Writer advanced level par jata hai — styles, templates, table of contents, track changes aur mail merge. Board practical me yahi topics file banane me kaam aate hain.",
+    points: ["Style ek click me poori formatting laga deta hai", "Template ready-made design hai, baar-baar use hota hai", "Table of Contents heading styles se automatic banti hai", "Track Changes editing ka record rakhta hai", "Document ko PDF aur dusre formats me export kar sakte hain"],
+    practice: "Heading styles lagakar ek document ki automatic Table of Contents banao.",
+    sections: [{h:"Board focus", b:"Styles aur TOC par theory aur practical dono me sawal aate hain."}]
+  },
+  "class10-spreadsheet": {
+    summary: "Advanced Spreadsheet me what-if analysis hota hai — Scenario, Goal Seek aur Solver se 'agar aisa ho to kya hoga' wale sawal solve hote hain. Macros repeat hone wale kaam ko automatic karte hain.",
+    points: ["Goal Seek: result pata hai, input nikaalna hai", "Scenario: alag-alag halat ke alag results compare karo", "Solver: best solution dhoondhta hai conditions ke saath", "Multiple sheets ko link karke data joda jata hai", "Macro recorded steps ko ek click me dohrata hai"],
+    practice: "Goal Seek se pata karo: 90% lane ke liye last subject me kitne marks chahiye.",
+    sections: [{h:"Exam point", b:"Goal Seek, Scenario aur Solver ka difference table bana kar yaad karo."}]
+  },
+  "class10-database": {
+    summary: "Database data ko table me organized rakhta hai taaki dhoondhna, badalna aur report banana aasan ho. LibreOffice Base me table, query, form aur report bante hain.",
+    points: ["Table = rows (records) + columns (fields)", "Primary key har record ki unique pehchan hai", "Query sawal poochhti hai, form data bharne ke liye hai", "Report print ke liye sajaya gaya data hai", "Data types: text, number, date, boolean"],
+    practice: "Student table banao — Roll No. primary key rakho aur 80 se zyada marks wali query chalao.",
+    sections: [{h:"Practical file", b:"Table, query, form aur report — chaaro ke print practical file me lagte hain."}]
+  },
+  "class10-web": {
+    summary: "Web Applications me internet par kaam karna aur surakshit rehna seekhte hain — browsing, e-mail, e-commerce, online safety aur accessibility.",
+    points: ["Strong password: lamba, alag, kisi ke saath share nahi", "Phishing fake message se dhokha deta hai — link check karo", "HTTPS wali site zyada surakshit hoti hai", "Accessibility: sabke liye website use karna aasan banana", "Digital footprint: internet par tumhari chhapi hui jaankari"],
+    practice: "Apne accounts ki privacy settings check karo aur two-step verification on karo.",
+    sections: [{h:"Board tip", b:"Online safety par case-based sawal aate hain — real example se jawab do."}]
+  },
+  "class11-computer-systems": {
+    summary: "Computer system hardware aur software se milkar banta hai. CPU dimaag hai, memory yaad rakhti hai, input-output devices baat-cheet karte hain aur operating system sabko sambhalta hai.",
+    points: ["CPU = ALU (calculation) + CU (control)", "RAM temporary, ROM permanent memory hai", "Cache CPU ke sabse paas wali tez memory hai", "OS ke kaam: process, memory, file aur device management", "System software vs application software ka difference yaad karo"],
+    practice: "Apne phone/computer ke RAM, storage aur processor ki jaankari dhoondhkar likho.",
+    sections: [{h:"Exam focus", b:"Memory hierarchy ka diagram aur OS ke functions pakke sawal hain."}]
+  },
+  "class11-python-basics": {
+    summary: "Python duniya ki sabse aasan aur powerful programming languages me se ek hai. Variables, data types, operators, condition aur loops seekhkar tum apne pehle programs likh sakte ho.",
+    points: ["print() output deta hai, input() user se data leta hai", "Data types: int, float, str, bool, list", "if-elif-else decision leta hai, for/while loop dohrata hai", "Indentation (space) Python me block banata hai", "String par slicing aur methods board ke favourite hain"],
+    practice: "User se naam aur umar lekar ek greeting program banao, phir 1 se 10 tak table print karo.",
+    sections: [{h:"Shuruaat ka rule", b:"Roz ek chhota program khud likho. Copy-paste se programming nahi aati."}]
+  },
+  "class11-data-representation": {
+    summary: "Computer sirf 0 aur 1 samajhta hai. Number system, encoding aur boolean logic se samajh aata hai ki text, photo aur gaana binary me kaise badalta hai.",
+    points: ["Binary base 2, octal base 8, decimal base 10, hexadecimal base 16", "1 byte = 8 bits, 1 KB = 1024 bytes", "ASCII aur Unicode characters ke code hain", "Logic gates: AND, OR, NOT — truth table yaad karo", "Conversion ke steps likhkar practice karo, shortcut baad me"],
+    practice: "25 ko binary me, 101101 ko decimal me badlo aur steps dikhao.",
+    sections: [{h:"Marks trick", b:"Conversion me steps ke bhi marks milte hain — sirf jawab mat likho."}]
+  },
+  "class12-functions": {
+    summary: "Function code ka woh hissa hai jo naam dekar baar-baar use hota hai. Arguments, return value, scope aur recursion board ke sabse scoring topics me hain.",
+    points: ["def se function banta hai, return se value wapas aati hai", "Local variable function ke andar, global bahar jeeta hai", "Default, positional aur keyword arguments samjho", "Recursion: function khud ko bulata hai, base case zaroori hai", "Module ready-made functions ka collection hai"],
+    practice: "Factorial ka function loop se aur recursion se — dono tareeke se likho.",
+    sections: [{h:"Output sawal", b:"Scope wale output questions me pehle dekho variable local hai ya global."}]
+  },
+  "class12-file-handling": {
+    summary: "File handling se program ka data file me save hota hai aur baad me padha jata hai. Text, binary aur CSV — teeno file types board aur practical dono me aate hain.",
+    points: ["Modes: r padhna, w likhna, a jodna, r+ dono", "read(), readline(), readlines() ka difference pakka karo", "Binary file ke liye pickle module use hota hai", "CSV file comma se alag data rakhti hai", "File band karna mat bhoolo — with statement best hai"],
+    practice: "Ek text file me 5 lines likho, phir padhkar har line ke shabd gino.",
+    sections: [{h:"Practical tip", b:"File handling ke 4-5 ready programs practical file ke liye taiyaar rakho."}]
+  },
+  "class12-stacks": {
+    summary: "Stack ek data structure hai jo LIFO par chalta hai — Last In, First Out. Jaise plates ka dher: jo plate sabse upar rakhi, wahi pehle uthegi. Push jodta hai, Pop nikaalta hai.",
+    points: ["Push = top par jodna, Pop = top se nikaalna", "Peek top element dikhata hai bina nikaale", "Khali stack se pop = underflow, bhare se push = overflow", "Applications: undo, back button, expression evaluation", "Python list se stack banana board ka favourite program hai"],
+    practice: "List se stack banao — push, pop, peek aur display functions ke saath.",
+    sections: [{h:"Output sawal", b:"Push-pop ke sequence ke baad stack ki halat poochhi jati hai — diagram bana kar solve karo."}]
+  },
+  "class12-networks": {
+    summary: "Computer network do ya zyada computers ko jodta hai taaki data aur resources share ho sakein. Types, devices, protocols aur web services is chapter ke main topics hain.",
+    points: ["LAN chhota area, MAN sheher, WAN desh-duniya", "Hub, switch, router, modem — har device ka kaam alag", "Protocol baat-cheet ke niyam hain: HTTP, FTP, TCP/IP", "Topology: bus, star, ring, mesh — diagram ke saath yaad karo", "Cloud computing: internet par storage aur software"],
+    practice: "Apne ghar/school ke network ka diagram banao aur har device ka naam likho.",
+    sections: [{h:"Board focus", b:"Device pehchanna aur topology ke fayde-nuksan par sawal aate hain."}]
+  }
+});
+
+// Resource detail pages ka content
+window.DN_RESOURCE_CONTENT = [
+  { why:"Notes ke saath textbook se practice karne se concepts aur pakke hote hain. Pehle notes padho, phir book ke questions solve karo.", who:"Class 9-10 IT (402) students", caution:"Latest session ki book hi lein, syllabus badal sakta hai." },
+  { why:"Board pattern ke questions aur Python/SQL practice ke liye ek achhi reference book kaam aati hai.", who:"Class 12 Computer Science students", caution:"Book ke saath sample paper practice zaroor karein." },
+  { why:"Coding practice ke liye apna device hone se roz practice ho pati hai.", who:"Class 11-12 aur coding seekhne wale students", caution:"Budget aur warranty dekhkar hi kharidein, jaldbazi na karein." },
+  { why:"Handwritten notes achhe register aur saaf pen se bante hain — revision me wahi notes kaam aate hain.", who:"Sab classes ke students", caution:"Mehenga hona zaroori nahi, saaf aur mazboot hona chahiye." },
+  { why:"School practical LibreOffice par hota hai — Writer, Calc, Impress, Base sab free milta hai.", who:"Class 9-10 IT students", caution:"Sirf official website se download karein." },
+  { why:"Python practical aur project ke liye official Python chahiye hota hai.", who:"Class 11-12 Computer Science students", caution:"Install karte time 'Add to PATH' tick karna mat bhoolein." }
+];

@@ -218,6 +218,8 @@
             <ul>${content.points.map((pt) => `<li>${esc(pt)}</li>`).join("")}</ul>
             <h3>Practice</h3>
             <p>${esc(content.practice)}</p>
+            ${(content.sections || []).map((sec) =>
+              `<h3>${esc(sec.h)}</h3><p>${esc(sec.b)}</p>`).join("")}
           </article>
           ${n.pdf ? `<div class="side-card" style="margin-top:20px"><h2>📄 PDF notes yahin padho</h2>
             <iframe class="pdf-frame" src="${esc(n.pdf)}" title="${esc(n.title)} PDF" loading="lazy"></iframe>
@@ -279,8 +281,11 @@
       </div>
       <article class="paper">
         <h2>Ye kyun recommend kiya?</h2>
-        <p>Ye resource students ke kaam ka hai isliye yahan rakha hai. Asli link aur
-        detail jald update hogi — tab tak notes library se padhai jaari rakho.</p>
+        <p>${esc((window.DN_RESOURCE_CONTENT[Number(i)] || {}).why || r.desc)}</p>
+        <h3>Kiske liye hai?</h3>
+        <p>${esc((window.DN_RESOURCE_CONTENT[Number(i)] || {}).who || "Sab students")}</p>
+        <h3>Dhyaan dein</h3>
+        <p>${esc((window.DN_RESOURCE_CONTENT[Number(i)] || {}).caution || "")}</p>
         ${r.url ? `<p><a class="btn primary" href="${esc(r.url)}" target="_blank" rel="noopener sponsored">${esc(r.cta)} →</a></p>`
                 : `<p><strong>Coming Soon</strong> — link jald aayega.</p>`}
         <p class="disclosure"><strong>Disclosure:</strong> Kuch links affiliate/referral ho sakte hain.
