@@ -1,0 +1,9 @@
+{
+  "name": "Devanshu Notes",
+  "short_name": "Devanshu Notes",
+  "start_url": ".",
+  "display": "standalone",
+  "background_color": "#071b33",
+  "theme_color": "#071b33",
+  "icons": [{"src": "assets/favicon.svg", "sizes": "any", "type": "image/svg+xml"}]
+}

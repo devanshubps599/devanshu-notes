@@ -1,0 +1,179 @@
+<!doctype html>
+<html lang="hi">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Devanshu Notes — CBSE Computer Science & IT Notes | Class 9–12</title>
+  <meta name="description" content="Devanshu Notes: CBSE Class 9–12 Computer Science & IT handwritten-style notes, PDF notes, YouTube Shorts, important questions and revision — easy Hindi me. Remove Fear. Install Logic.">
+  <meta name="theme-color" content="#071b33">
+  <meta property="og:title" content="Devanshu Notes — Remove Fear. Install Logic.">
+  <meta property="og:description" content="Class-wise, chapter-wise, topic-wise CBSE CS & IT notes with YouTube Shorts and PDF notes.">
+  <meta property="og:type" content="website">
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="manifest" href="manifest.webmanifest">
+  <link rel="stylesheet" href="assets/style.css">
+  <!-- Google AdSense: approval ke baad apna publisher ID assets/config.js me daalein.
+       Tab tak ad slots sirf labelled placeholders dikhayenge, fake ads nahi. -->
+</head>
+<body>
+  <a class="skip" href="#main">Content par jayein</a>
+  <header class="topbar">
+    <a class="brand" href="#home" aria-label="Devanshu Notes home">
+      <span class="logo">DN</span>
+      <span><strong>Devanshu Notes</strong><small>Remove Fear. Install Logic.</small></span>
+    </a>
+    <button class="menu-btn" id="menuBtn" aria-label="Menu kholein" aria-expanded="false">☰</button>
+    <nav id="mainNav" aria-label="Main navigation">
+      <a href="#notes">Notes PDF</a>
+      <a href="#videos">Videos</a>
+      <a href="#quiz">Quiz</a>
+      <a href="#resources">Resources</a>
+      <a href="#about">About</a>
+      <a class="nav-cta" href="https://www.youtube.com/@DevanshuNotes" target="_blank" rel="noopener">▶ YouTube</a>
+    </nav>
+  </header>
+
+  <main id="main">
+    <!-- HERO -->
+    <section class="hero" id="home">
+      <div class="hero-copy">
+        <p class="eyebrow">CBSE • Class 9–12 • Computer Science & IT • Easy Hindi</p>
+        <h1>Notes jo exam me <span>marks</span> dilayein.</h1>
+        <p class="lead">Class-wise, chapter-wise, topic-wise handwritten-style notes — har topic ke saath YouTube Short, PDF notes aur revision questions. Devanshu Sir aur unke students ke saath, bina dar ke.</p>
+        <div class="hero-actions">
+          <a class="btn primary" href="#notes">📚 Notes dekho</a>
+          <a class="btn" href="https://youtube.com/shorts/79vuQaGvLH8" target="_blank" rel="noopener">▶ Pehli Short dekho</a>
+        </div>
+        <div class="stats" aria-label="Channel highlights">
+          <div><strong>9–12</strong><small>Classes</small></div>
+          <div><strong>402 + CS</strong><small>IT & Computer Science</small></div>
+          <div><strong>Daily</strong><small>Notes Shorts</small></div>
+        </div>
+      </div>
+      <div class="hero-card">
+        <img src="https://i.ytimg.com/vi/79vuQaGvLH8/hqdefault.jpg" alt="IT vs ITeS — Devanshu Notes ki pehli Short" loading="lazy">
+        <div class="hero-card-body">
+          <span class="badge">Latest Short</span>
+          <h2>IT vs ITeS Kya Hota Hai?</h2>
+          <p>Class 9 IT 402 • Unit 1 • Handwritten Notes</p>
+          <a href="https://youtube.com/shorts/79vuQaGvLH8" target="_blank" rel="noopener">Video dekho →</a>
+        </div>
+      </div>
+    </section>
+
+    <div class="ad-slot" data-ad-slot="home-top" aria-label="Advertisement placeholder">
+      <small>Advertisement</small><span>AdSense approval ke baad yahan ad dikhega</span>
+    </div>
+
+    <!-- CLASS CARDS -->
+    <section class="section" id="classes">
+      <div class="section-head">
+        <p class="eyebrow">Apni class chuno</p>
+        <h2>Har class ke liye alag notes library</h2>
+      </div>
+      <div class="class-grid" id="classGrid"></div>
+    </section>
+
+    <!-- NOTES -->
+    <section class="section alt" id="notes">
+      <div class="section-head">
+        <p class="eyebrow">PDF Notes Library</p>
+        <h2>Notes search karo, video dekho, PDF download karo</h2>
+        <p>Har video ke notes yahin milenge — Short ke description me is page ka link lagega, taaki student seedha sahi note par pahunche.</p>
+      </div>
+      <div class="toolbar" role="search">
+        <input id="noteSearch" type="search" placeholder="Search: spreadsheet, python, IT vs ITeS…" aria-label="Notes search">
+        <div class="chips" id="classChips" aria-label="Class filter"></div>
+      </div>
+      <div class="notes-grid" id="notesGrid"></div>
+      <p class="empty" id="notesEmpty" hidden>Koi note nahi mila. Dusra word try karo, dost.</p>
+    </section>
+
+    <div class="ad-slot" data-ad-slot="notes-middle" aria-label="Advertisement placeholder">
+      <small>Advertisement</small><span>AdSense approval ke baad yahan ad dikhega</span>
+    </div>
+
+    <!-- VIDEOS -->
+    <section class="section" id="videos">
+      <div class="section-head">
+        <p class="eyebrow">YouTube Integration</p>
+        <h2>Latest Shorts & playlists</h2>
+        <p>Nayi Short upload hote hi uska card aur notes link yahan jud jayega.</p>
+      </div>
+      <div class="video-grid" id="videoGrid"></div>
+      <div class="center-actions">
+        <a class="btn primary" href="https://www.youtube.com/@DevanshuNotes" target="_blank" rel="noopener">Devanshu Notes subscribe karo</a>
+        <a class="btn" href="https://www.youtube.com/playlist?list=PLU4l61xTkUPw" target="_blank" rel="noopener">Class 9 IT Unit 1 Playlist</a>
+        <a class="btn" href="https://www.youtube.com/@DevanshuSirCS" target="_blank" rel="noopener">Study with Devanshu Sir</a>
+      </div>
+    </section>
+
+    <!-- QUIZ -->
+    <section class="section alt" id="quiz">
+      <div class="section-head">
+        <p class="eyebrow">Interactive Revision</p>
+        <h2>2-minute quiz — apni taiyaari check karo</h2>
+      </div>
+      <div class="quiz-card">
+        <div class="quiz-top"><span id="quizProgress">Question 1</span><span id="quizScore">Score: 0</span></div>
+        <h3 id="quizQuestion"></h3>
+        <div class="quiz-options" id="quizOptions"></div>
+        <p class="quiz-feedback" id="quizFeedback" aria-live="polite"></p>
+        <button class="btn primary" id="quizNext" hidden>Agla question →</button>
+        <button class="btn" id="quizRestart" hidden>Phir se try karo</button>
+      </div>
+    </section>
+
+    <!-- RESOURCES / AFFILIATE -->
+    <section class="section" id="resources">
+      <div class="section-head">
+        <p class="eyebrow">Student Resources</p>
+        <h2>Recommended books, tools & useful links</h2>
+        <p class="disclosure"><strong>Disclosure:</strong> Kuch links affiliate/referral ho sakte hain. Aap unse kharidenge to channel ko chhota commission mil sakta hai — aapko extra paisa nahi dena padega. Sirf wahi cheezein yahan rakhenge jo students ke sach me kaam ki hain.</p>
+      </div>
+      <div class="resource-grid" id="resourceGrid"></div>
+    </section>
+
+    <!-- CHARACTERS / ABOUT -->
+    <section class="section alt" id="about">
+      <div class="section-head">
+        <p class="eyebrow">Meet the Class</p>
+        <h2>Devanshu Sir aur unke students</h2>
+        <p>Learn with Fun • Grow with Values • Stay Curious • Believe in Yourself</p>
+      </div>
+      <div class="cast-grid" id="castGrid"></div>
+      <div class="about-box">
+        <h3>Devanshu Notes kya hai?</h3>
+        <p>Ye CBSE Class 9–12 ke Computer Science aur IT students ke liye ek notes-first channel aur website hai. Har topic pehle Short me samjhaya jata hai, phir usi ke handwritten-style PDF notes yahan milte hain — taaki revision exam se pehle 5 minute me ho jaye.</p>
+        <p><strong>Remove Fear. Install Logic.</strong></p>
+      </div>
+    </section>
+
+    <!-- NEWSLETTER / FOLLOW -->
+    <section class="section cta">
+      <h2>Roz ek naya note, bina miss kiye</h2>
+      <p>YouTube par subscribe karo aur bell on karo. Nayi Short aate hi uske PDF notes is website par jud jayenge.</p>
+      <div class="center-actions">
+        <a class="btn primary" href="https://www.youtube.com/@DevanshuNotes?sub_confirmation=1" target="_blank" rel="noopener">🔔 Subscribe Devanshu Notes</a>
+        <a class="btn" href="#notes">Notes library dekho</a>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div>
+      <strong>Devanshu Notes</strong>
+      <p>CBSE Computer Science & IT • Class 9–12 • Easy Hindi<br>Remove Fear. Install Logic.</p>
+    </div>
+    <nav aria-label="Footer">
+      <a href="#notes">Notes</a><a href="#videos">Videos</a><a href="#quiz">Quiz</a>
+      <a href="#resources">Resources</a><a href="privacy.html">Privacy</a><a href="terms.html">Terms</a>
+    </nav>
+    <p class="copyright">© <span id="year"></span> Devanshu Notes. Notes sirf personal study ke liye hain.</p>
+  </footer>
+
+  <script src="assets/config.js"></script>
+  <script src="assets/data.js"></script>
+  <script src="assets/app.js"></script>
+</body>
+</html>
