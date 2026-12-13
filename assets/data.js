@@ -386,3 +386,26 @@ window.DN_RESOURCE_CONTENT = [
   { why:"School practical LibreOffice par hota hai — Writer, Calc, Impress, Base sab free milta hai.", who:"Class 9-10 IT students", caution:"Sirf official website se download karein." },
   { why:"Python practical aur project ke liye official Python chahiye hota hai.", who:"Class 11-12 Computer Science students", caution:"Install karte time 'Add to PATH' tick karna mat bhoolein." }
 ];
+
+// Dusri Short live (13 Dec 2026) — website par bhi jud gayi
+window.DN_NOTES.unshift({
+  id: "class9-it-applications", classId: "9",
+  title: "IT Kahan-Kahan Use Hota Hai? — IT Ke Applications",
+  chapter: "Unit 1: Introduction to IT-ITeS Industry",
+  desc: "Education, Banking, Healthcare, Governance — trick: Padhai, Paisa, Sehat, Sarkar. Dusri Short ke notes.",
+  video: "https://youtube.com/shorts/ZmssWFakbBw", pdf: "",
+  tags: ["IT Applications", "Unit 1", "402"]
+});
+window.DN_CONTENT["class9-it-applications"] = {
+  summary: "IT ke chaar bade applications hain — Education, Banking, Healthcare aur Governance. Trick yaad karo: Padhai, Paisa, Sehat, Sarkar. Har application ke saath ek example likhna exam me full marks ki aadat hai.",
+  points: ["Education: online classes, smart board, result software", "Banking: ATM (ITeS service), UPI, net banking", "Healthcare: patient records, online lab reports, telemedicine", "Governance: Aadhaar, DigiLocker, online sarkari forms", "Exam point: chaaro ke 1-1 example = Unit 1 ke 4 marks"],
+  practice: "Online railway ticket booking kis application me aayegi? Jawab video ke comment me likho, aur comment me JOB bhi likho — agli video IT jobs par hai!",
+  sections: [{h:"Agli video ka raaz", b:"IT industry me kaun-kaun si jobs milti hain aur kaise? Agli Short me flashback ke saath yahi khulega."}]
+};
+window.DN_VIDEOS.unshift({
+  title: "IT Kahan-Kahan Use Hota Hai?! Class 9 IT 402 Unit 1",
+  desc: "Padhai, Paisa, Sehat, Sarkar — IT ke 4 applications ek trick me.",
+  url: "https://youtube.com/shorts/ZmssWFakbBw",
+  thumb: "https://i.ytimg.com/vi/ZmssWFakbBw/hqdefault.jpg",
+  badge: "Class 9 IT 402 • Unit 1"
+});
